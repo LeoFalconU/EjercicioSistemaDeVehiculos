@@ -50,28 +50,31 @@ public class Vehiculo {
         this.anio = anio;
     }
 
+
     public void setPrecio(double precio) {
         this.precio = precio;
     }
 
 
 
-    
+
     public void mostrarInfo() {
         System.out.println("------Información del Vehículo------");
         System.out.println("Marca: " + marca);
         System.out.println("Modelo: " + modelo);
         System.out.println("Año: " + anio);
-        System.out.println("Precio: $" + precio);
+        System.out.println("Precio: $" + precio + "mxn");
         System.out.println(" ");
     }
 
     public void encender() {
         System.out.println("El vehículo " + marca + " ha sido encendido.");
+        System.out.println(" ");
     }
 
     public void aplicarDescuento() {
         precio = precio * 0.90;
         System.out.println("Nuevo precio de $" + precio + "por un descuento de 10%");
+        System.out.println(" ");
     }
 }

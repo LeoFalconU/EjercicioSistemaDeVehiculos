@@ -26,9 +26,9 @@ public class Main {
                     double precioAuto = pd.pedirDecimal("Ingresa el precio");
                     int puertas = pd.pedirEntero("Ingresa el numero de puertas", 2, 6);
                     String combustible = pd.pedirCadna("Tipo de combustible (Magan/Premium/Diesel)");
-
                     Auto auto = new Auto(marcaAuto, modeloAuto, anioAuto, precioAuto, puertas, combustible);
                     System.out.println(" ");
+                    
                     auto.mostrarInfo();
                     auto.encender();
                     auto.tocarClaxon();
@@ -42,11 +42,11 @@ public class Main {
                     String modeloCamion = pd.pedirCadna("Ingresa el modelo");
                     int anioCamion = pd.pedirEntero("Año", 1900, 2025);
                     double precioCamion = pd.pedirDecimal("Ingresa el precio");
-                    int capacidad = pd.pedirEntero("Registra su capacidad de carga en Kilogramos", 1, 10000);
+                    int capacidad = pd.pedirEntero("Registra su capacidad de carga en Kilogramos", 1, 100000);
                     int ejes = pd.pedirEntero("Numero de ejes", 1, 10);
-
                     Camion camion = new Camion(marcaCamion, modeloCamion, anioCamion, precioCamion, capacidad, ejes);
                     System.out.println(" ");
+                   
                     camion.mostrarInfo();
                     camion.encender();
                     camion.cargarMercancia();
@@ -60,9 +60,8 @@ public class Main {
                     break;
 
                 case 4:
-                    System.out.println("Gr5acias por usar el sistema");
+                    System.out.println("Gracias por usar el sistema");
                     break;
-
 
                 default:
                     System.out.println("Error, opcion no valida");
@@ -70,7 +69,7 @@ public class Main {
 
 
         } while (opcion != 4);
-        
+
     }
 }
 
